@@ -241,15 +241,15 @@ Indices and tables
 ------------------
 
 * :ref:`genindex`
-* `Javadoc <./apidocs/index.html>`_
+* `Javadoc <_static/apidocs/index.html>`_
 * :ref:`search`
 
 
 Classes in this section
 -----------------------
 
-.. [#f1] ``EnvConfiguration`` `<apidocs/de/htwsaar/config/EnvConfiguration.html>`_
-.. [#f2] ``DynamicConfig`` `<apidocs/de/htwsaar/config/DynamicConfig.html>`_
+.. [#f1] ``EnvConfiguration`` `<_static/apidocs/de/htwsaar/config/EnvConfiguration.html>`_
+.. [#f2] ``DynamicConfig`` `<_static/apidocs/de/htwsaar/config/DynamicConfig.html>`_
 
 
 

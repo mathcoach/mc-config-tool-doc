@@ -147,11 +147,11 @@ If the file specified by ``import = ...`` does not exist, it creates a template 
 
 .. rubric:: Footnotes
 
-.. [#f1] ``@NeedConfig`` `<apidocs/de/htwsaar/config/annotation/NeedConfig.html>`_
-.. [#f2] ``EnvConfiguration`` `<apidocs/de/htwsaar/config/EnvConfiguration.html>`_
-.. [#f3] ``ImportCfgFileNotFound`` `<apidocs/de/htwsaar/config/ImportCfgFileNotFound.html>`_
-.. [#f4] ``ConfigCollector`` `<apidocs/de/htwsaar/config/ConfigCollector.html>`_
-.. [#f5] ``ConfigEntries.Entry`` `<apidocs/de/htwsaar/config/ConfigEntries.Entry.html>`_
-.. [#f6] ``ConfigEntries.ConfigUser`` `<apidocs/de/htwsaar/config/ConfigEntries.ConfigUser.html>`_
+.. [#f1] ``@NeedConfig`` `<_static/apidocs/de/htwsaar/config/annotation/NeedConfig.html>`_
+.. [#f2] ``EnvConfiguration`` `<_static/apidocs/de/htwsaar/config/EnvConfiguration.html>`_
+.. [#f3] ``ImportCfgFileNotFound`` `<_static/apidocs/de/htwsaar/config/ImportCfgFileNotFound.html>`_
+.. [#f4] ``ConfigCollector`` `<_static/apidocs/de/htwsaar/config/ConfigCollector.html>`_
+.. [#f5] ``ConfigEntries.Entry`` `<_static/apidocs/de/htwsaar/config/ConfigEntries.Entry.html>`_
+.. [#f6] ``ConfigEntries.ConfigUser`` `<_static/apidocs/de/htwsaar/config/ConfigEntries.ConfigUser.html>`_
 
 
