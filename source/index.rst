@@ -23,4 +23,4 @@ A library to simplify configuration of Java Software
 * :doc:`quickstart`
 * :doc:`parser-properties-file`
 * :doc:`gen-config`
-* `Javadoc <./apidocs/index.html>`_
+* `Javadoc <./_static/apidocs/index.html>`_
