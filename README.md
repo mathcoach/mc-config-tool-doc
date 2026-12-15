@@ -3,6 +3,6 @@
 
 ### API 
 
-Link [apidocs](./apidocs/index.html)
+Link [apidocs](_static/apidocs/index.html)
 
 

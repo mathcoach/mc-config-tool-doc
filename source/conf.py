@@ -24,9 +24,9 @@ copyright = '2026, Hong-Phuc Bui'
 author = 'Hong-Phuc Bui'
 
 # The short X.Y version
-version = '4'
+version = '5'
 # The full version, including alpha/beta/rc tags
-release = '4.2.5'
+release = '5.0.0'
 
 
 # -- General configuration ---------------------------------------------------
